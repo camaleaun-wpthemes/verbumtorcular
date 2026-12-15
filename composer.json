@@ -1,12 +1,17 @@
 {
     "require-dev": {
-        "wp-coding-standards/wpcs": "^2.3"
+        "wp-coding-standards/wpcs": "^3.4.1"
     },
     "require": {
-        "dealerdirect/phpcodesniffer-composer-installer": "^0.6.2",
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
         "twbs/bootstrap": "^4.5"
     },
     "scripts": {
         "tests": "composer install && vendor/bin/phpcs -p"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
     }
 }
